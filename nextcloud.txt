@@ -1,0 +1,4 @@
+nextcloud.com
+download.nextcloud.com
+apps.nextcloud.com
+updates.nextcloud.com
