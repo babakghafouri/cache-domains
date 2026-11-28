@@ -211,6 +211,42 @@
       "domain_files": [
         "iranapps.txt"
       ]
+    },
+    {
+      "name": "docker",
+      "description": "Docker Hub registry and CDN",
+      "notes": "HTTPS requires SNI passthrough; encrypted traffic is not cached.",
+      "mixed_content": true,
+      "domain_files": [
+        "docker.txt"
+      ]
+    },
+    {
+      "name": "github",
+      "description": "GitHub and GitHub Container Registry",
+      "notes": "HTTPS requires SNI passthrough; encrypted traffic is not cached.",
+      "mixed_content": true,
+      "domain_files": [
+        "github.txt"
+      ]
+    },
+    {
+      "name": "alpine",
+      "description": "Alpine Linux package repositories",
+      "notes": "HTTPS requires SNI passthrough; encrypted traffic is not cached.",
+      "mixed_content": true,
+      "domain_files": [
+        "alpine.txt"
+      ]
+    },
+    {
+      "name": "nextcloud",
+      "description": "Nextcloud downloads and services",
+      "notes": "HTTPS requires SNI passthrough; encrypted traffic is not cached.",
+      "mixed_content": true,
+      "domain_files": [
+        "nextcloud.txt"
+      ]
     }
   ]
 }
